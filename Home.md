@@ -7,5 +7,5 @@ We hope this wiki will contribute to ku poll project by vision, requirement.
 Please refer to side bar on the right to access the section that you interested.
 
 ## Page
-1. [Requirement](https://github.com/TaninDean/ku-polls/wiki/Requirement)
+1. [Requirements](https://github.com/TaninDean/ku-polls/wiki/Requirement)
 2. [Vision Statement](https://github.com/TaninDean/ku-polls/wiki/Vision%20Statement)
