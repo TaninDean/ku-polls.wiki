@@ -7,4 +7,4 @@ our product is an easy to use web application that provides ability to submit a 
 modify one’s choice any time during the polling period. 
 
 Our web application will can handle a lot of people to use in same time, can find any interested poll, easy UI for any user to use it,
-can give a good UX to user who use this web application,
+make it dry code and easy to read for any development
