@@ -9,3 +9,4 @@ Please refer to side bar on the right to access the section that you interested.
 ## Page
 1. [Requirements](https://github.com/TaninDean/ku-polls/wiki/Requirements)
 2. [Vision Statement](https://github.com/TaninDean/ku-polls/wiki/Vision%20Statement)
+3. [Iteration 1 Plan](https://github.com/TaninDean/ku-polls/wiki/Iteration%201%20Plan)
