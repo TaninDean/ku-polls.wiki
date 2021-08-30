@@ -6,7 +6,7 @@ and web application can recorded it.
 
 ## Feature
 1. The web application can then correctly save data from use.
-2. User an change their answer.
+2. The poll will end by dead line date.
 3. Admin can config easily 
 
 ## Acceptance Criteria.
