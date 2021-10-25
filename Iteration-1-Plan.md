@@ -1,5 +1,3 @@
-# Iteration 1 Plan
-
 ## Goal
 A web application can show all question, user can select a answer or change the answer, user can submit the polls
 and web application can recorded it.
