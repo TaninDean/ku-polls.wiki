@@ -1,5 +1,6 @@
 ## Goal
-A web application all question can't vote after end date, improve user interface in vote and result page, improve security
+A web application has login and logout features, and users must first authorize themselves before voting. Users can only vote once each question.
+to be aware of the same user voting multiple times
 ## Feature
 1. User can login-logout.
 2. User can vote only one answer per question.
