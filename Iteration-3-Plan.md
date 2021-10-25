@@ -3,7 +3,7 @@ A web application has login and logout features, and users must first authorize 
 to be aware of the same user voting multiple times
 ## Feature
 1. User can login-logout.
-2. User can vote only one answer per question.
+2. User can only vote once each question.
 3. User need login before vote.
 
 ## Acceptance Criteria.
