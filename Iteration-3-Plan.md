@@ -1,5 +1,3 @@
-# Iteration 2 Plan
-
 ## Goal
 A web application all question can't vote after end date, improve user interface in vote and result page, improve security
 ## Feature
